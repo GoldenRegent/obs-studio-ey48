@@ -1,4 +1,4 @@
-# 
+# Oculto Vegas Pro para PC addons é o melhor Vegas Pro para PC addons com câmera virtual e troca de cenas. Seguro, confiável e otimizado para máximo desempenho.
 
 
 
